@@ -1,0 +1,116 @@
+[
+  {
+    "planningOnly": true,
+    "currency": "USD",
+    "taxIncluded": false,
+    "template": "conference-swag",
+    "original": "tote",
+    "best": "stickers",
+    "gapCents": 0,
+    "guidance": "Confirm the product and colors before changing the plan.",
+    "note": "US estimates include shipping. Availability does not reserve quantities. Confirm timing, final price and tax before payment.",
+    "excluded": [],
+    "candidates": [
+      {
+        "product": "stickers",
+        "totalCents": 28730,
+        "blockers": [],
+        "requiresSizes": false
+      },
+      {
+        "product": "tote",
+        "totalCents": 77130,
+        "blockers": [
+          "$171.30 over the total budget."
+        ],
+        "requiresSizes": false
+      },
+      {
+        "product": "mug",
+        "totalCents": 113930,
+        "blockers": [
+          "$539.30 over the total budget."
+        ],
+        "requiresSizes": false
+      },
+      {
+        "product": "essential-tee",
+        "totalCents": 115930,
+        "blockers": [
+          "Requires apparel sizes.",
+          "$559.30 over the total budget."
+        ],
+        "requiresSizes": true
+      },
+      {
+        "product": "cap",
+        "totalCents": 133130,
+        "blockers": [
+          "$731.30 over the total budget."
+        ],
+        "requiresSizes": false
+      },
+      {
+        "product": "notebook",
+        "totalCents": 147930,
+        "blockers": [
+          "$879.30 over the total budget."
+        ],
+        "requiresSizes": false
+      },
+      {
+        "product": "bottle",
+        "totalCents": 153930,
+        "blockers": [
+          "$939.30 over the total budget."
+        ],
+        "requiresSizes": false
+      },
+      {
+        "product": "premium-tee",
+        "totalCents": 165130,
+        "blockers": [
+          "Requires apparel sizes.",
+          "$1,051.30 over the total budget."
+        ],
+        "requiresSizes": true
+      },
+      {
+        "product": "kit",
+        "totalCents": 192330,
+        "blockers": [
+          "Requires apparel sizes.",
+          "$1,323.30 over the total budget."
+        ],
+        "requiresSizes": true
+      },
+      {
+        "product": "hoodie",
+        "totalCents": 313930,
+        "blockers": [
+          "Requires apparel sizes.",
+          "$2,539.30 over the total budget."
+        ],
+        "requiresSizes": true
+      },
+      {
+        "product": "polo",
+        "totalCents": 365530,
+        "blockers": [
+          "Requires apparel sizes.",
+          "$3,055.30 over the total budget."
+        ],
+        "requiresSizes": true
+      },
+      {
+        "product": "quarter-zip",
+        "totalCents": 381530,
+        "blockers": [
+          "Requires apparel sizes.",
+          "$3,215.30 over the total budget."
+        ],
+        "requiresSizes": true
+      }
+    ]
+  }
+]
